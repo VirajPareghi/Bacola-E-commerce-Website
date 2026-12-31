@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bacola Online Grocery Shopping</title>
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+<body>
+    <!-- Top Navigation Bar -->
+    <div class="top-nav">
+        <div class="container">
+            <div class="top-nav-left">
+                <ul>
+                    <li><a href="file:///C:/Users/Viraj/Desktop/Project/AboutUs.html">About Us</a></li>
+                    <li><a href="file:///C:/Users/Viraj/Desktop/Project/login.html">My account</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                </ul>
+            </div>
+            <div class="top-nav-center">
+                <p><i class="fas fa-truck"></i> 100% Secure delivery without contacting the courier</p>
+            </div>
+            <div class="top-nav-right">
+                <p>Need help? Call Us: <a href="tel:0020500" class="phone-number">0020 500</a></p>
+                
+                <!-- Language Dropdown -->
+                <div class="dropdown">
+                    <button class="dropbtn">English <i class="fa fa-chevron-down"></i></button>
+                    <div class="dropdown-content">
+                        <a href="#">English</a>
+                        <a href="#">French</a>
+                        <a href="#">Spanish</a>
+                        <a href="#">German</a>
+                    </div>
+                </div>
+                
+                <!-- Currency Dropdown -->
+                <div class="dropdown">
+                    <button class="dropbtn">USD <i class="fa fa-chevron-down"></i></button>
+                    <div class="dropdown-content">
+                        <a href="#">USD</a>
+                        <a href="#">EUR</a>
+                        <a href="#">GBP</a>
+                        <a href="#">CAD</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="file:///C:/Users/Viraj/Desktop/Project/index.html">
+                    <img src="assets/images/bacola-logo.png" alt="Bacola Logo">
+                    <span class="logo-text">Online Grocery Shopping Center</span>
+                </a>
+            </div>
+            
+            <div class="location-selector">
+                <div class="dropdown">
+                    <button class="dropbtn location-btn">
+                        <span>Your Location</span>
+                        <span class="select-location">Select a Location</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#">New York</a>
+                        <a href="#">Los Angeles</a>
+                        <a href="#">Chicago</a>
+                        <a href="#">Houston</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+            
+            <div class="user-account">
+                <a href="file:///C:/Users/Viraj/Desktop/Project/login.html"><i class="fa fa-user"></i></a>
+            </div>
+            
+            <div class="shopping-cart">
+                <a href="#">
+                    <i class="fa fa-shopping-basket"></i>
+                    <span class="cart-total">$0.00</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <div class="main-nav-container">
+        <div class="container">
+            <!-- Categories section - left side -->
+            <div class="categories-section">
+                <div class="categories-dropdown">
+                    <button class="categories-btn">
+                        <i class="fas fa-bars"></i>
+                        ALL CATEGORIES
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="product-count">
+                    TOTAL 63 PRODUCTS
+                </div>
+            </div>
+    
+            <!-- Navigation links - right side -->
+            <div class="navigation-section">
+                <nav class="main-nav">
+                    <ul class="nav-links">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link active">HOME <i class="fas fa-chevron-down"></i></a>
+                            <ul class="nav-dropdown">
+                                <li><a href="#">Home 1</a></li>
+                                <li><a href="#">Home 2</a></li>
+                                <li><a href="#">Home 3</a></li>
+                                <li><a href="#">Home 4</a></li>
+                                <li><a href="#">Home 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item shop-item">
+                            <a href="#" class="nav-link">SHOP <i class="fas fa-chevron-down"></i></a>
+                            <div class="mega-dropdown">
+                                <div class="mega-dropdown-container">
+                                    <div class="mega-dropdown-section">
+                                        <a href="#"><h5>Shop list</h5></a>
+                                        <ul>
+                                            <li><a href="#">Shop Default</a></li>
+                                            <li><a href="#">Shop Right Sidebar</a></li>
+                                            <li><a href="#">Shop Wide</a></li>
+                                            <li><a href="#">List Left Sidebar</a></li>
+                                            <li><a href="#">Load More Button</a></li>
+                                            <li><a href="#">Infinite Scrolling</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-dropdown-section">
+                                        <a href="#"><h5>Product Detail</h5></a>
+                                        <ul>
+                                            <li><a href="#">Product Default</a></li>
+                                            <li><a href="#">Product Variable</a></li>
+                                            <li><a href="#">Product Grouped</a></li>
+                                            <li><a href="#">Product External</a></li>
+                                            <li><a href="#">Product Downloadable</a></li>
+                                            <li><a href="#">Product With Video</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-dropdown-section">
+                                        <a href="#"><h5>Product Types</h5></a>
+                                        <ul>
+                                            <li><a href="#">Single Type 1</a></li>
+                                            <li><a href="#">Single Type 2</a></li>
+                                            <li><a href="#">Single Type 3</a></li>
+                                            <li><a href="#">Single Type 4</a></li>
+                                            <li><a href="#">Thumbnails Left</a></li>
+                                            <li><a href="#">Zoom Image</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-dropdown-section">
+                                        <a href="#"><h5>Shop Pages</h5></a>
+                                        <ul>
+                                            <li><a href="#">Cart</a></li>
+                                            <li><a href="#">Checkout</a></li>
+                                            <li><a href="#">My account</a></li>
+                                            <li><a href="#">Wishlist</a></li>
+                                            <li><a href="#">Order Tracking</a></li>
+                                            <li><a href="#">Order on WhatsApp</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="mega-dropdown-section">
+                                        <a href="#"><h5>Shop Layouts</h5></a>
+                                        <ul>
+                                            <li><a href="#">Two Columns</a></li>
+                                            <li><a href="#">Three Columns</a></li>
+                                            <li><a href="#">Three Columns Wide</a></li>
+                                            <li><a href="#">Four Columns</a></li>
+                                            <li><a href="#">Four Columns Wide</a></li>
+                                            <li><a href="#">Five Columns wide</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">
+                                <i class="fas fa-drumstick-bite"></i> MEATS & SEAFOOD
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">
+                                <i class="fas fa-bread-slice"></i> BAKERY
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">
+                                <i class="fas fa-mug-hot"></i> BEVERAGES
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">CONTACT</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+<!-- 
+     Banner Section -->
+<section class="main-banner">
+    <div class="container">
+        <!-- Categories section -->
+        <div class="left-content">
+            <div class="categories-section">
+                <div class="categories-list">
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-apple-alt"></i>
+                                Fruits & Vegetables
+                                <i class="fas fa-chevron-right"></i>
+                            </a>
+                            <div class="sub-categories">
+                                <ul>
+                                    <li><a href="#">Fresh Fruits</a></li>
+                                    <li><a href="#">Fresh Vegetables</a></li>
+                                    <li><a href="#">Herbs & Seasonings</a></li>
+                                    <li><a href="#">Organic Produce</a></li>
+                                    <li><a href="#">Packaged Produce</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-drumstick-bite"></i>
+                                Meats & Seafood
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-egg"></i>
+                                Breakfast & Dairy
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-bread-slice"></i>
+                                Breads & Bakery
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-mug-hot"></i>
+                                Beverages
+                                <i class="fas fa-chevron-right"></i>
+                            </a>
+                            <div class="sub-categories">
+                                <ul>
+                                    <li><a href="#">Coffee</a></li>
+                                    <li><a href="#">Tea</a></li>
+                                    <li><a href="#">Juices</a></li>
+                                    <li><a href="#">Soft Drinks</a></li>
+                                    <li><a href="#">Water</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-ice-cream"></i>
+                                Frozen Foods
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cookie-bite"></i>
+                                Biscuits & Snacks
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-leaf"></i>
+                                Grocery & Staples
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Special Offer Box -->
+                <a href="#"><div class="promo-card" style="background-image: url(assets/images/banner-box.jpg);">
+                    <div class="promo-card-content">
+                        <div class="promo-tag">Bacola Natural Foods</div>
+                        <h3 class="promo-subtitle">Special Organic</h3>
+                        <h2 class="promo-title">Roats Burger</h2>
+                        <div class="promo-price">
+                            <span class="price-label">only-from</span>
+                            <span class="price-value">$14.99</span>
+                        </div>
+                    </div>
+                </div></a>
+
+                <!-- Freshest Products Box -->
+                <a href="#"><div class="promo-card" style="background-image: url(assets/images/bacola-banner-04.jpg);">
+                    <div class="promo-card-content">
+                        <div class="promo-tag">Best Bakery Products</div>
+                        <h3 class="promo-subtitle">Freshest Products</h3>
+                        <h2 class="promo-title">every hour.</h2>
+                        <div class="promo-price">
+                            <span class="price-label">only-from</span>
+                            <span class="price-value">$24.99</span>
+                        </div>
+                        <a href="#" class="shop-now-button">Shop Now</a>
+                    </div>
+                </div></a>
+
+                <!-- Service Benefits Section -->
+                <div class="service-benefits">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="service-text">
+                            <p><strong>Download the Bacola App</strong> to your Phone.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="service-text">
+                            <p><strong>Order now</strong> so you dont miss the opportunities.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="far fa-clock"></i>
+                        </div>
+                        <div class="service-text">
+                            <p><strong>Your order will arrive</strong> at your door in 15 minutes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trending Products Section -->
+                <div class="trending-products">
+                    <h3 class="section-title">TRENDING PRODUCTS</h3>
+                    
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="assets/images/product-image-7-346x310.jpg" alt="USDA Choice Angus Beef Stew Meat">
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">USDA Choice Angus Beef Stew Meat</h4>
+                            <div class="product-price">
+                                <span class="regular-price">$79.99</span>
+                                <span class="sale-price">$49.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="assets/images/product-image-4.jpg" alt="Warrior Blend Organic">
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Warrior Blend Organic</h4>
+                            <div class="product-price">
+                                <span class="regular-price">$39.00</span>
+                                <span class="sale-price">$29.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="assets/images/product-image-48.jpg" alt="Encore Seafoods Stuffed Alaskan Salmon">
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Encore Seafoods Stuffed Alaskan Salmon</h4>
+                            <div class="product-price">
+                                <span class="regular-price">$32.49</span>
+                                <span class="sale-price">$27.49</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="assets/images/product-image-5-346x310.jpg" alt="Vital Farms Pasture-Raised Egg Bites Bacon & Cheddar">
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Vital Farms Pasture-Raised Egg Bites Bacon & Cheddar</h4>
+                            <div class="product-price">
+                                <span class="regular-price">$29.00</span>
+                                <span class="sale-price">$25.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="assets/images/product-image-46.jpg" alt="Field Roast Chao Cheese Creamy Original">
+                        </div>
+                        <div class="product-info">
+                            <h4 class="product-name">Field Roast Chao Cheese Creamy Original</h4>
+                            <div class="product-price">
+                                <span class="regular-price">$24.00</span>
+                                <span class="sale-price">$19.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- customer-comment -->
+                <div class="customer-comment">
+                    <h2>Customer Comment</h2>
+                    <div class="comment-box">
+                        <h3>The Best Marketplace</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+                        <div class="customer-info">
+                            <img src="assets/images/avatar-3.jpg" alt="Profile Picture">
+                            <div class="customer-details">
+                                <p class="customer-name">Tina Mcdonnell</p>
+                                <p class="customer-title">Sales Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+        </div>
+        
+        <!-- Adding right-content wrapper around slider content -->
+<div class="right-content">
+    <!-- Slider section (existing code) -->
+    <div class="slider-content">
+        <div id="mainSlider" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            
+            <!-- Slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: url('assets/images/slider-image-1.jpg');">
+                    <div class="slider-content-wrap">
+                        <div class="slider-text">
+                            <span class="exclusive-offer">EXCLUSIVE OFFER</span>
+                            <span class="discount-badge">-20% OFF</span>
+                            <h2>Specialist in the<br>grocery store</h2>
+                            <p>Only this week. Don't miss...</p>
+                            <div class="price-tag">from <span>$7.99</span></div>
+                            <a href="#" class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: url('assets/images/slider-image-2.jpg');">
+                    <div class="slider-content-wrap">
+                        <div class="slider-text">
+                            <span class="exclusive-offer">BEST DEALS</span>
+                            <span class="discount-badge">-15% OFF</span>
+                            <h2>Fresh vegetables<br>every day</h2>
+                            <p>Healthy choices for your family</p>
+                            <div class="price-tag">from <span>$5.99</span></div>
+                            <a href="#" class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: url('assets/images/slider-3.jpg');">
+                    <div class="slider-content-wrap">
+                        <div class="slider-text">
+                            <span class="exclusive-offer">LIMITED TIME</span>
+                            <span class="discount-badge">-25% OFF</span>
+                            <h2>Quality meats<br>& seafood</h2>
+                            <p>Premium selections at great prices</p>
+                            <div class="price-tag">from <span>$9.99</span></div>
+                            <a href="#" class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    
+    <!-- New Product Slider Section using Owl Carousel -->
+    <!-- The Product Slider Section - with updated buttons -->
+    <div class="product-slider-section">
+        <div class="section-title">
+            <h2>Best Sellers</h2>
+            <p>Do not miss the current offers until the end of March.</p>
+            <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+    
+    <div class="owl-carousel product-carousel">
+        <!-- Product Item 1 -->
+        <!-- Product Card Structure -->
+        <div class="product-card">
+            <div class="product-badge">
+                <span class="discount">23%</span>
+                <span class="recommended">RECOMMENDED</span>
+            </div>
+            <div class="product-thumbnail">
+                <img src="assets/images/product-image-62-346x310.jpg" alt="All Natural Italian-Style Chicken Meatballs">
+                <!-- Moved these buttons to top right -->
+                <div class="quick-actions">
+                    <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                    <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                </div>
+            </div>
+            <div class="product-details">
+                <h4>All Natural Italian-Style Chicken Meatballs</h4>
+                <div class="product-meta">
+                    <span class="stock-status">IN STOCK</span>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span class="rating-count">1</span>
+                    </div>
+                </div>
+                <div class="product-price">
+                    <span class="regular-price">$9.35</span>
+                    <span class="sale-price">$7.25</span>
+                </div>
+                <!-- Moved add to cart button here -->
+                <a href="#" class="add-to-cart">Add to cart</a>
+            </div>
+        </div>
+            
+            <!-- Product Item 2 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">24%</span>
+                    
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-60-346x310.jpg" alt="Angie's Boomchickapop Sweet & Salty Kettle Corn">
+                    <!-- Moved these buttons to top right -->
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Angie's Boomchickapop Sweet & Salty Kettle Corn</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$4.29</span>
+                        <span class="sale-price">$3.29</span>
+                    </div>
+                    <!-- Moved add to cart button here -->
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+            
+            <!-- Product Item 3 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">19%</span>
+                    <span class="organic">ORGANIC</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-46-346x310.jpg" alt="Field Roast Chao Cheese Creamy Original">
+                    <!-- Moved these buttons to top right -->
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Field Roast Chao Cheese Creamy Original</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$24.00</span>
+                        <span class="sale-price">$19.50</span>
+                    </div>
+                    <!-- Moved add to cart button here -->
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+            
+            <!-- Product Item 4 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">18%</span>
+                    <span class="organic">ORGANIC</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-59-346x310.jpg" alt="Blue Diamond Almonds Lightly Salted">
+                    <!-- Moved these buttons to top right -->
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Blue Diamond Almonds Lightly Salted</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$11.68</span>
+                        <span class="sale-price">$10.58</span>
+                    </div>
+                    <!-- Moved add to cart button here -->
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+            
+            <!-- Additional Products (to enable carousel) -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">15%</span>
+                    
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-32-346x310.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer">
+                    <!-- Moved these buttons to top right -->
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Nestle Original Coffee-Mate Coffee Creamer</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$13.99</span>
+                        <span class="sale-price">$11.99</span>
+                    </div>
+                    <!-- Moved add to cart button here -->
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+            <!-- Product item 6 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">38%</span>
+                    
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-7-346x310.jpg" alt="USDA Choice Angus Beef Stew Meat">
+                    <!-- Moved these buttons to top right -->
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>USDA Choice Angus Beef Stew Meat</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$79.99</span>
+                        <span class="sale-price">$49.99</span>
+                    </div>
+                    <!-- Moved add to cart button here -->
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Add this inside the right-content div, after the banner section -->
+    <div class="product-offer-section">
+        <a href="#" class="offer-container">
+            <div class="offer-badge">
+                <span>19%</span>
+            </div>
+            <div class="offer-image">
+                <img src="assets/images/product-image-50.jpg" alt="Chobani Complete Vanilla Greek Yogurt">
+            </div>
+            <div class="offer-details">
+                <div class="offer-price">
+                    <span class="regular-price">$5.49</span>
+                    <span class="sale-price">$4.49</span>
+                </div>
+                <h3 class="offer-title">Chobani Complete Vanilla Greek Yogurt</h3>
+                <div class="offer-meta">
+                    <span class="weight">1 kg</span>
+                    <span class="stock-status">IN STOCK</span>
+                </div>
+                <div class="offer-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="offer-timer">
+                    <div class="timer-container">
+                        <div class="timer-wrap">
+                            <div class="timer-item">
+                                <span class="timer-count">61</span>
+                                <span class="timer-label">:</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-count">10</span>
+                                <span class="timer-label">:</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-count">39</span>
+                                <span class="timer-label">:</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-count">07</span>
+                            </div>
+                        </div>
+                        <div class="timer-text">Remains until the end of the offer</div>
+                    </div>
+                </div>
+            </div>
+        </a>
+    
+        <a href="#" class="discount-banner">
+            <div class="discount-text">
+                <span>Super discount for your</span>
+                <strong>first purchase.</strong>
+            </div>
+            <div class="discount-code">FREE25BAC</div>
+            <div class="discount-info">Use discount code in checkout!</div>
+        </a>
+    </div>
+    <!-- new-product-section -->
+    <div class="new-products-section">
+        <div class="section-title">
+          <h2>NEW PRODUCTS</h2>
+          <p>New products with updated stocks.</p>
+          <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">23%</span>
+                    <span class="recommended">RECOMMENDED</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-62-346x310.jpg" alt="All Natural Italian-Style Chicken Meatballs">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>All Natural Italian-Style Chicken Meatballs</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$9.35</span>
+                        <span class="sale-price">$7.25</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">24%</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-60-346x310.jpg" alt="Angie's Boomchickapop Sweet & Salty Kettle Corn">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Angie's Boomchickapop Sweet & Salty Kettle Corn</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$4.29</span>
+                        <span class="sale-price">$3.29</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">19%</span>
+                    <span class="organic">ORGANIC</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-46-346x310.jpg" alt="Field Roast Chao Cheese Creamy Original">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Field Roast Chao Cheese Creamy Original</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$24.00</span>
+                        <span class="sale-price">$19.50</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">18%</span>
+                    <span class="organic">ORGANIC</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-59-346x310.jpg" alt="Blue Diamond Almonds Lightly Salted">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Blue Diamond Almonds Lightly Salted</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$11.68</span>
+                        <span class="sale-price">$10.58</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">15%</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-32-346x310.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Nestle Original Coffee-Mate Coffee Creamer</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$13.99</span>
+                        <span class="sale-price">$11.99</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">38%</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-7-346x310.jpg" alt="USDA Choice Angus Beef Stew Meat">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>USDA Choice Angus Beef Stew Meat</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$79.99</span>
+                        <span class="sale-price">$49.99</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">29%</span>
+                    <span class="organic">ORGANIC</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-50.jpg" alt="Fresh Organic Broccoli Crowns">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Fresh Organic Broccoli Crowns</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$6.77</span>
+                        <span class="sale-price">$4.85</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="product-badge">
+                    <span class="discount">19%</span>
+                    <span class="recommended">RECOMMENDED</span>
+                </div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/product-image-48.jpg" alt="Chobani Complete Vanilla Greek Yogurt">
+                    <div class="quick-actions">
+                        <a href="#" class="wishlist-btn"><i class="far fa-heart"></i></a>
+                        <a href="#" class="quickview-btn"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h4>Chobani Complete Vanilla Greek Yogurt</h4>
+                    <div class="product-meta">
+                        <span class="stock-status">IN STOCK</span>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">1</span>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        <span class="regular-price">$5.49</span>
+                        <span class="sale-price">$4.49</span>
+                    </div>
+                    <a href="#" class="add-to-cart">Add to cart</a>
+                </div>
+            </div>
+        </div>
+      </div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="newsletter-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="newsletter-title">$20 discount for your first order</h2>
+                <h3 class="newsletter-title">Join our newsletter and get...</h3>
+                <p class="newsletter-desc">Join our email subscription now to get updates on promotions and coupons.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+            <div class="col-md-6 d-none d-md-block">
+                <div class="newsletter-image">
+                    <img src="assets/images/coupon.png" alt="Newsletter Coupon">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+    <div class="container">
+        <div class="features-row">
+            <div class="feature-item">
+                <i class="fas fa-leaf"></i>
+                <h5>Everyday fresh products</h5>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-truck"></i>
+                <h5>Free delivery for order over $70</h5>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-tags"></i>
+                <h5>Daily Mega Discounts</h5>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-dollar-sign"></i>
+                <h5>Best price on the market</h5>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-categories">
+            <div class="footer-category">
+                <h3>Fruit & Vegetables</h3>
+                <ul>
+                    <li><a href="#">Fresh Vegetables</a></li>
+                    <li><a href="#">Herbs & Seasonings</a></li>
+                    <li><a href="#">Fresh Fruits</a></li>
+                    <li><a href="#">Cuts & Sprouts</a></li>
+                    <li><a href="#">Exotic Fruits & Veggies</a></li>
+                    <li><a href="#">Packaged Produce</a></li>
+                    <li><a href="#">Party Trays</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-category">
+                <h3>Breakfast & Dairy</h3>
+                <ul>
+                    <li><a href="#">Milk & Flavoured Milk</a></li>
+                    <li><a href="#">Butter and Margarine</a></li>
+                    <li><a href="#">Cheese</a></li>
+                    <li><a href="#">Eggs Substitutes</a></li>
+                    <li><a href="#">Honey</a></li>
+                    <li><a href="#">Marmalades</a></li>
+                    <li><a href="#">Sour Cream and Dips</a></li>
+                    <li><a href="#">Yogurt</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-category">
+                <h3>Meat & Seafood</h3>
+                <ul>
+                    <li><a href="#">Breakfast Sausage</a></li>
+                    <li><a href="#">Dinner Sausage</a></li>
+                    <li><a href="#">Beef</a></li>
+                    <li><a href="#">Chicken</a></li>
+                    <li><a href="#">Sliced Deli Meat</a></li>
+                    <li><a href="#">Shrimp</a></li>
+                    <li><a href="#">Wild Caught Fillets</a></li>
+                    <li><a href="#">Crab and Shellfish</a></li>
+                    <li><a href="#">Farm Raised Fillets</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-category">
+                <h3>Beverages</h3>
+                <ul>
+                    <li><a href="#">Water</a></li>
+                    <li><a href="#">Sparkling Water</a></li>
+                    <li><a href="#">Soda & Pop</a></li>
+                    <li><a href="#">Coffee</a></li>
+                    <li><a href="#">Milk & Plant-Based Milk</a></li>
+                    <li><a href="#">Tea & Kombucha</a></li>
+                    <li><a href="#">Drink Boxes & Pouches</a></li>
+                    <li><a href="#">Craft Beer</a></li>
+                    <li><a href="#">Wine</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-category">
+                <h3>Breads & Bakery</h3>
+                <ul>
+                    <li><a href="#">Milk & Flavoured Milk</a></li>
+                    <li><a href="#">Butter and Margarine</a></li>
+                    <li><a href="#">Cheese</a></li>
+                    <li><a href="#">Eggs Substitutes</a></li>
+                    <li><a href="#">Honey</a></li>
+                    <li><a href="#">Marmalades</a></li>
+                    <li><a href="#">Sour Cream and Dips</a></li>
+                    <li><a href="#">Yogurt</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="top-bar-content">
+            <!-- Left side - Phone number -->
+            <div class="left-section">
+                <div class="phone-section">
+                    <div class="phone-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="phone-info">
+                        <div class="phone-number">8 800 555-55</div>
+                        <div class="working-hours">Working 8:00 - 22:00</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right side - App and social -->
+            <div class="right-section">
+                <div class="app-section">
+                    <div class="app-text">
+                        Download App on Mobile : 
+                        <span class="discount-text">15% discount on your first purchase</span>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="#" class="app-button google-play">
+                            <img src="assets/images/google-play.png" alt="Get it on Google Play">
+                        </a>
+                        <a href="#" class="app-button app-store">
+                            <img src="assets/images/app-store.png" alt="Download on the App Store">
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Container with margin-top and border-bottom -->
+<div class="separator"></div>
+            
+    <!-- Script -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
